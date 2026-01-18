@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "assalafiyyah-center-event",
+  "private_key_id": "7a08a04e819a6820eefa52dc35938cf5cd813880",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDagFF95x61ResX\nkxZwJfks2GQUYzrINPOratQNUcQurc7exrQzXy5oP4X4VbR0VQ6pckeX3qxNEMH0\nRPOWVhbL/v6+MWsTcJqMn276mChCylQEolVJqU2J+x8RUi+xaXi3IQhW33eI0wUy\ncyILUbA7hf673RVbweAF4buXHTqGSM/4GyeoJhGZayIMbgrM/31atzhs++8DhdOr\njKIZjFsoO70USMsSvy0ECMy0bEY7Od2wvVotdWyJLnytGrWjBb53DGbLNUip7386\nSBoBl5JIDtX5eGOMbgHhBMjQgKCZJYhFfiY58ik+3hDvRSIjZawQoWcgJ+H0IPxU\n0WaOQwHvAgMBAAECggEAIVmilpf3PO3eEywVKaryHGEu7Vmz+Cj05D4a/al0Szem\nMqSbjpfBipHfjebu8y6kXUKfINQQ8nZTVEhN8a1UL3DNSxRZ5o6yWDJhiwg8ZO1i\n444vfF3GAwB8XnVv6CFUFoeJMVFMemrTCT8/fADM6FjsZ5o4D1hJLDynGEqSyzn7\nd2aey//Ddzd2uJ/alEhAxtyqCy5dveVjol8pve96nbAMGjb1toz3e5AbWerMybQA\noSBtHAAtc40AUt9SDmorsP078C+zWzB38H3XESoHOSzjqRHI9uXnmC8upYtNK48W\n0gGPZZhetLmvrWa2G94TKvtLeiHZ2Y5/2nkXccmVwQKBgQD+kfaCa4Y2s5gQxHFw\nHcsW3gZDy5XM40keW5MjDV9xw2kMDjxE+zTuetMcbmIHElaeUBbMaaT3f8gW4NPV\nT7SBIndpQqULq7AokXuoUUCiRVRjDT6Mq+8OH3ygJkakcZWvru+gWq/1U/dmTFRa\nE5Fr/bOTc53mvtt4QgXFGX8hYQKBgQDbun5Dw/E6DO5tYr3YvgblS0lpVd2TG/xH\nX7gUUzbNQ3weOCg3bwXUKSWKwS+4r03ONHoReke7PlA2Wl/hvWRHDSfd1uKbJm6N\nlN4qT82MTDoBWFeTp22qLP/vbANNLvOR0qnR0336kBBYnGEEMGC5w5S6bdRT0ulL\n2QjztoLVTwKBgQCDAR54k1joQZfZ2R3/cnWW+P8EWHpoi/aO1tVrTnB1nPgsKg89\n+ICO0Upe8TclKHzGz7RL0XoBnBKeI2kf9vqPEeudkZxZ2yq2VdfrEJVQbJk2uBQe\nVESbYfzCdbAY5BMB6+aJAOJYP7OrQ1CNYlCN4GtPUEpL+p/6zQ8nFS3lQQKBgCIo\nX7CRKVLo57fBfdnP0KqchZEGdCeGVjWSP7+JIB/Qud7IxBe5/qH4s4ladtyzA9lm\ndwN4iuYkzbtlWTpygsA431WxLhEIbG8+ETtqpH2G7A2BejvN71JhJHhHxkudXOfy\nY8vmoNLuylu8E6jfDGpUaS6CHFvbkcDkwGuCl9wpAoGBAIsQn3pXNRo53zoQWDR/\nkSeQGIN9VtJQz7ad7iqOSllEw4Z4re+z+xIiChqB/SDoJ4s1IgcEU3twe8e7SxmE\npR1e8UQVLHVbTRhUJDU2WCV3uPWHfSvSWjgog/QxLz8mICZdbzaTdWOTn/n/c5x4\noM85iEwSuW6ll4r0GYY9scP6\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@assalafiyyah-center-event.iam.gserviceaccount.com",
+  "client_id": "107296140520753251400",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40assalafiyyah-center-event.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
